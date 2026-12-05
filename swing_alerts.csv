@@ -172,3 +172,11 @@ date,sym,setup,event,price
 2026-11-27,NKE,short_bounce,signal-muted,37.31999969482422
 2026-11-27,RIVN,short_bounce,signal-muted,12.180000305175781
 2026-11-27,DKNG,short_bounce,signal-muted,17.829999923706055
+2026-12-04,XOM,pullback,closed +0.06R,162.0589
+2026-12-04,T,short_bounce,closed +0.01R,23.0115
+2026-12-04,F,short_bounce,closed +0.60R,11.3657
+2026-12-04,NFLX,short_bounce,closed +0.22R,59.3296
+2026-12-04,NKE,short_bounce,closed +0.26R,35.4977
+2026-12-04,RIVN,short_bounce,closed -0.15R,12.3562
+2026-12-04,DKNG,short_bounce,closed +0.22R,16.9235
+2026-12-04,CVS,short_bounce,signal-muted,86.05000305175781
