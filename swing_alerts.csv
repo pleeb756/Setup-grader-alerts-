@@ -180,3 +180,14 @@ date,sym,setup,event,price
 2026-12-04,RIVN,short_bounce,closed -0.15R,12.3562
 2026-12-04,DKNG,short_bounce,closed +0.22R,16.9235
 2026-12-04,CVS,short_bounce,signal-muted,86.05000305175781
+2026-12-17,PINS,short_bounce,closed -0.48R,21.2106
+2026-12-17,BA,short_bounce,closed +0.03R,166.6133
+2026-12-17,CVS,short_bounce,closed +0.43R,83.9420
+2026-12-17,ORCL,short_bounce,signal-muted,120.01000213623047
+2026-12-17,ARM,short_bounce,signal-muted,192.60000610351562
+2026-12-17,SMCI,short_bounce,signal-muted,25.440000534057617
+2026-12-17,IONQ,short_bounce,signal-muted,33.04999923706055
+2026-12-17,TSM,short_bounce,signal-muted,357.07000732421875
+2026-12-17,INTC,short_bounce,signal-muted,58.59000015258789
+2026-12-17,ASTS,short_bounce,signal-muted,25.959999084472656
+2026-12-17,QCOM,short_bounce,signal-muted,168.00999450683594

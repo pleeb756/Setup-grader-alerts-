@@ -1,6 +1,6 @@
 {
  "universe": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "fallback",
   "symbols": [
    "TSLA",
@@ -168,48 +168,102 @@
    "entry_date": "2026-11-23"
   },
   {
-   "sym": "PINS",
+   "sym": "ORCL",
    "setup": "short_bounce",
-   "signal_date": "2026-11-25",
-   "status": "open",
-   "pushed": false,
-   "atr": 1.042844718133817,
-   "base_low": 16.295000076293945,
-   "base_hi": 21.600000381469727,
-   "pivot": 21.600000381469727,
-   "close": 19.709999084472656,
-   "entry_open": 19.959999084472656,
-   "stop0": 22.557130880264964,
-   "entry_date": "2026-11-27"
-  },
-  {
-   "sym": "BA",
-   "setup": "short_bounce",
-   "signal_date": "2026-11-27",
-   "status": "open",
-   "pushed": false,
-   "atr": 5.414588929160404,
-   "base_low": 155.55999755859375,
-   "base_hi": 179.19000244140625,
-   "pivot": 179.19000244140625,
-   "close": 167.24000549316406,
-   "entry_open": 167.0399932861328,
-   "stop0": 180.49294561239077,
-   "entry_date": "2026-11-30"
-  },
-  {
-   "sym": "CVS",
-   "setup": "short_bounce",
-   "signal_date": "2026-12-04",
+   "signal_date": "2026-12-17",
    "status": "pending",
    "pushed": false,
-   "atr": 2.685609480393167,
-   "base_low": 77.70999908447266,
-   "base_hi": 90.70999908447266,
-   "pivot": 90.70999908447266,
-   "close": 86.05000305175781
+   "atr": 7.319522803997407,
+   "base_low": 92.2699966430664,
+   "base_hi": 118.69999694824219,
+   "pivot": 118.69999694824219,
+   "close": 120.01000213623047
+  },
+  {
+   "sym": "ARM",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-17",
+   "status": "pending",
+   "pushed": false,
+   "atr": 14.322850607559086,
+   "base_low": 143.5500030517578,
+   "base_hi": 191.64999389648438,
+   "pivot": 191.64999389648438,
+   "close": 192.60000610351562
+  },
+  {
+   "sym": "SMCI",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-17",
+   "status": "pending",
+   "pushed": false,
+   "atr": 1.9625365337150442,
+   "base_low": 20.760000228881836,
+   "base_hi": 26.739999771118164,
+   "pivot": 26.739999771118164,
+   "close": 25.440000534057617
+  },
+  {
+   "sym": "IONQ",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-17",
+   "status": "pending",
+   "pushed": false,
+   "atr": 2.815445699972199,
+   "base_low": 20.280000686645508,
+   "base_hi": 36.220001220703125,
+   "pivot": 36.220001220703125,
+   "close": 33.04999923706055
+  },
+  {
+   "sym": "TSM",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-17",
+   "status": "pending",
+   "pushed": false,
+   "atr": 17.514273957588966,
+   "base_low": 317.29998779296875,
+   "base_hi": 385.6988432029995,
+   "pivot": 385.6988432029995,
+   "close": 357.07000732421875
+  },
+  {
+   "sym": "INTC",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-17",
+   "status": "pending",
+   "pushed": false,
+   "atr": 4.18245525172613,
+   "base_low": 49.15999984741211,
+   "base_hi": 63.91999816894531,
+   "pivot": 63.91999816894531,
+   "close": 58.59000015258789
+  },
+  {
+   "sym": "ASTS",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-17",
+   "status": "pending",
+   "pushed": false,
+   "atr": 2.7244500583105618,
+   "base_low": 21.742000579833984,
+   "base_hi": 31.354999542236328,
+   "pivot": 31.354999542236328,
+   "close": 25.959999084472656
+  },
+  {
+   "sym": "QCOM",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-17",
+   "status": "pending",
+   "pushed": false,
+   "atr": 8.543717167575249,
+   "base_low": 145.82000732421875,
+   "base_hi": 180.45794308214693,
+   "pivot": 180.45794308214693,
+   "close": 168.00999450683594
   }
  ],
  "regime": false,
- "last_run": "2026-12-04"
+ "last_run": "2026-12-17"
 }

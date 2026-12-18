@@ -1,6 +1,6 @@
 # Swing outcomes
 
-88 closed, 6 open or pending. Updated 2026-12-05.
+91 closed, 11 open or pending. Updated 2026-12-18.
 
 Wait for 30+ per row before judging. Compare with swing_backtest.md.
 
@@ -8,7 +8,7 @@ Wait for 30+ per row before judging. Compare with swing_backtest.md.
 |---|---|---|
 | pullback | False | 59 / 51% / -0.03 / -2.0 / PF 0.87 |
 | pullback | True | 13 / 15% / -0.59 / -7.7 / PF 0.06 |
-| short_bounce | False | 16 / 62% / +0.02 / +0.3 / PF 1.11 |
+| short_bounce | False | 19 / 63% / +0.01 / +0.2 / PF 1.08 |
 
 ## Alpaca paper account
 
