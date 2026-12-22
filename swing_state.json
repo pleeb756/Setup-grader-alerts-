@@ -1,6 +1,6 @@
 {
  "universe": {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "fallback",
   "symbols": [
    "TSLA",
@@ -258,21 +258,6 @@
    "entry_date": "2026-12-18"
   },
   {
-   "sym": "ASTS",
-   "setup": "short_bounce",
-   "signal_date": "2026-12-17",
-   "status": "open",
-   "pushed": false,
-   "atr": 2.7244500583105618,
-   "base_low": 21.742000579833984,
-   "base_hi": 31.354999542236328,
-   "pivot": 31.354999542236328,
-   "close": 25.959999084472656,
-   "entry_open": 25.219999313354492,
-   "stop0": 32.01851445947422,
-   "entry_date": "2026-12-18"
-  },
-  {
    "sym": "QCOM",
    "setup": "short_bounce",
    "signal_date": "2026-12-17",
@@ -291,111 +276,222 @@
    "sym": "T",
    "setup": "short_bounce",
    "signal_date": "2026-12-18",
-   "status": "pending",
+   "status": "open",
    "pushed": false,
    "atr": 0.6084951878302223,
    "base_low": 21.520000457763672,
    "base_hi": 23.479999542236328,
    "pivot": 23.479999542236328,
-   "close": 23.6200008392334
+   "close": 23.6200008392334,
+   "entry_open": 23.59000015258789,
+   "stop0": 25.099443122087152,
+   "entry_date": "2026-12-21"
   },
   {
    "sym": "RIVN",
    "setup": "short_bounce",
    "signal_date": "2026-12-18",
-   "status": "pending",
+   "status": "open",
    "pushed": false,
    "atr": 0.668038550757403,
    "base_low": 10.284000396728516,
    "base_hi": 12.819999694824219,
    "pivot": 12.819999694824219,
-   "close": 12.569999694824219
+   "close": 12.569999694824219,
+   "entry_open": 12.739999771118164,
+   "stop0": 14.403726148126113,
+   "entry_date": "2026-12-21"
   },
   {
    "sym": "RIOT",
    "setup": "short_bounce",
    "signal_date": "2026-12-18",
-   "status": "pending",
+   "status": "open",
    "pushed": false,
    "atr": 1.4958182892011227,
    "base_low": 14.885000228881836,
    "base_hi": 21.065000534057617,
    "pivot": 21.065000534057617,
-   "close": 18.389999389648438
+   "close": 18.389999389648438,
+   "entry_open": 18.079999923706055,
+   "stop0": 21.810505646747007,
+   "entry_date": "2026-12-21"
   },
   {
    "sym": "IREN",
    "setup": "short_bounce",
    "signal_date": "2026-12-18",
-   "status": "pending",
+   "status": "open",
    "pushed": false,
    "atr": 1.7764894961307278,
    "base_low": 11.069999694824219,
    "base_hi": 17.170000076293945,
    "pivot": 17.170000076293945,
-   "close": 14.180000305175781
+   "close": 14.180000305175781,
+   "entry_open": 14.635000228881836,
+   "stop0": 19.068906469094216,
+   "entry_date": "2026-12-21"
   },
   {
    "sym": "BAC",
    "setup": "short_bounce",
    "signal_date": "2026-12-18",
-   "status": "pending",
+   "status": "open",
    "pushed": false,
    "atr": 1.1310601975699792,
    "base_low": 43.54999923706055,
    "base_hi": 49.037330177800705,
    "pivot": 49.037330177800705,
-   "close": 46.560001373291016
+   "close": 46.560001373291016,
+   "entry_open": 46.599998474121094,
+   "stop0": 49.40434896880898,
+   "entry_date": "2026-12-21"
   },
   {
    "sym": "NVDA",
    "setup": "short_bounce",
    "signal_date": "2026-12-18",
-   "status": "pending",
+   "status": "open",
    "pushed": false,
    "atr": 9.434719631046125,
    "base_low": 118.25,
    "base_hi": 171.22632532588216,
    "pivot": 171.22632532588216,
-   "close": 141.22000122070312
+   "close": 141.22000122070312,
+   "entry_open": 145.02000427246094,
+   "stop0": 168.53429334794004,
+   "entry_date": "2026-12-21"
   },
   {
    "sym": "UPST",
    "setup": "short_bounce",
    "signal_date": "2026-12-18",
-   "status": "pending",
+   "status": "open",
    "pushed": false,
    "atr": 1.0149740332950357,
    "base_low": 15.395000457763672,
    "base_hi": 18.219999313354492,
    "pivot": 18.219999313354492,
-   "close": 17.969999313354492
+   "close": 17.969999313354492,
+   "entry_open": 18.010000228881836,
+   "stop0": 20.538430312004987,
+   "entry_date": "2026-12-21"
   },
   {
    "sym": "GOOGL",
    "setup": "short_bounce",
    "signal_date": "2026-12-18",
-   "status": "pending",
+   "status": "open",
    "pushed": false,
    "atr": 10.050051760696274,
    "base_low": 259.0,
    "base_hi": 301.4474506002234,
    "pivot": 301.4474506002234,
-   "close": 282.489990234375
+   "close": 282.489990234375,
+   "entry_open": 294.5299987792969,
+   "stop0": 319.50786318164796,
+   "entry_date": "2026-12-21"
   },
   {
    "sym": "F",
    "setup": "short_bounce",
    "signal_date": "2026-12-18",
-   "status": "pending",
+   "status": "open",
    "pushed": false,
    "atr": 0.3802592692849327,
    "base_low": 11.050000190734863,
    "base_hi": 12.380000114440918,
    "pivot": 12.380000114440918,
-   "close": 11.859999656677246
+   "close": 11.859999656677246,
+   "entry_open": 11.970000267028809,
+   "stop0": 12.914663440107628,
+   "entry_date": "2026-12-21"
+  },
+  {
+   "sym": "ASTS",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-21",
+   "status": "pending",
+   "pushed": false,
+   "atr": 3.0681278609380325,
+   "base_low": 21.742000579833984,
+   "base_hi": 31.354999542236328,
+   "pivot": 31.354999542236328,
+   "close": 32.83000183105469
+  },
+  {
+   "sym": "BA",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-21",
+   "status": "pending",
+   "pushed": false,
+   "atr": 5.037455976717956,
+   "base_low": 147.97000122070312,
+   "base_hi": 177.8000030517578,
+   "pivot": 177.8000030517578,
+   "close": 161.17999267578125
+  },
+  {
+   "sym": "NFLX",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-21",
+   "status": "pending",
+   "pushed": false,
+   "atr": 1.9895928167952397,
+   "base_low": 56.560001373291016,
+   "base_hi": 62.709999084472656,
+   "pivot": 62.709999084472656,
+   "close": 63.06999969482422
+  },
+  {
+   "sym": "HOOD",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-21",
+   "status": "pending",
+   "pushed": false,
+   "atr": 4.331384553280681,
+   "base_low": 61.2599983215332,
+   "base_hi": 75.87000274658203,
+   "pivot": 75.87000274658203,
+   "close": 75.05000305175781
+  },
+  {
+   "sym": "HIMS",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-21",
+   "status": "pending",
+   "pushed": false,
+   "atr": 0.9940208998932171,
+   "base_low": 11.619999885559082,
+   "base_hi": 15.960000038146973,
+   "pivot": 15.960000038146973,
+   "close": 13.5
+  },
+  {
+   "sym": "OXY",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-21",
+   "status": "pending",
+   "pushed": false,
+   "atr": 1.3607692348623048,
+   "base_low": 47.65999984741211,
+   "base_hi": 56.70661802338284,
+   "pivot": 56.70661802338284,
+   "close": 50.97999954223633
+  },
+  {
+   "sym": "DKNG",
+   "setup": "short_bounce",
+   "signal_date": "2026-12-21",
+   "status": "pending",
+   "pushed": false,
+   "atr": 0.9388087971428811,
+   "base_low": 15.404999732971191,
+   "base_hi": 18.309999465942383,
+   "pivot": 18.309999465942383,
+   "close": 17.40999984741211
   }
  ],
  "regime": false,
- "last_run": "2026-12-18"
+ "last_run": "2026-12-21"
 }

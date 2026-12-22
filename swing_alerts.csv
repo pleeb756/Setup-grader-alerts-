@@ -200,3 +200,11 @@ date,sym,setup,event,price
 2026-12-18,UPST,short_bounce,signal-muted,17.969999313354492
 2026-12-18,GOOGL,short_bounce,signal-muted,282.489990234375
 2026-12-18,F,short_bounce,signal-muted,11.859999656677246
+2026-12-21,ASTS,short_bounce,closed -1.08R,32.5663
+2026-12-21,ASTS,short_bounce,signal-muted,32.83000183105469
+2026-12-21,BA,short_bounce,signal-muted,161.17999267578125
+2026-12-21,NFLX,short_bounce,signal-muted,63.06999969482422
+2026-12-21,HOOD,short_bounce,signal-muted,75.05000305175781
+2026-12-21,HIMS,short_bounce,signal-muted,13.5
+2026-12-21,OXY,short_bounce,signal-muted,50.97999954223633
+2026-12-21,DKNG,short_bounce,signal-muted,17.40999984741211
